@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="snake-style.css">
+</head>
+<body>
+    <div class="game-container">
+        <img src="https://silentiascreen.com/wp-content/uploads/2022/01/silentia.svg" alt="Silentia Logo" class="logo">
+        <h1>Silentia Snake</h1>
+        <div class="score-container">
+            <div class="score">Score: <span id="score">0</span></div>
+            <div class="high-score">High Score: <span id="highScore">0</span></div>
+        </div>
+        <canvas id="gameCanvas" width="400" height="400"></canvas>
+        <div class="controls">
+            <button id="startBtn">Start Game</button>
+            <button id="pauseBtn">Pause</button>
+        </div>
+        <div class="instructions">
+            <p>Use Arrow Keys or WASD to control the snake</p>
+            <p>Eat the red food to grow and score points</p>
+        </div>
+    </div>
+    <script src="snake-game.js"></script>
+</body>
+</html>
